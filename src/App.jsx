@@ -1,47 +1,29 @@
-// import Hero from "./components/hero/Hero";
-// import Services from "./components/services/Services";
-// import Portfolio from "./components/portfolio/Portfolio";
-// import Contact from "./components/contact/Contact";
-
-import { lazy, Suspense } from "react";
-import LazyLoad from "react-lazyload";
-
-const Hero = lazy(() => import("./components/hero/Hero"));
-const Services = lazy(() => import("./components/services/Services"));
-const Portfolio = lazy(() => import("./components/portfolio/Portfolio"));
-const Contact = lazy(() => import("./components/contact/Contact"));
+import Navbar from "./components/navbar/Navbar";
+import Hero from "./components/hero/Hero";
+import About from "./components/about/About";
+import Services from "./components/services/Services";
+import Experience from "./components/experience/Experience";
+import Portfolio from "./components/portfolio/Portfolio";
+import Research from "./components/research/Research";
+import Education from "./components/education/Education";
+import Contact from "./components/contact/Contact";
+import Footer from "./components/footer/Footer";
 
 const App = () => {
   return (
-    <div className="container">
-      <Suspense fallback={"loading..."}>
-        <LazyLoad height={"100vh"} offset={-100}>
-          <section id="#home">
-            <Hero />
-          </section>
-        </LazyLoad>
-      </Suspense>
-      <Suspense fallback={"loading..."}>
-        <LazyLoad height={"100vh"} offset={-100}>
-          <section id="#services">
-            <Services />
-          </section>{" "}
-        </LazyLoad>
-      </Suspense>
-      <Suspense fallback={"loading..."}>
-        <LazyLoad height={"600vh"} offset={-100}>
-          {/* <section id="#portfolio"> */}
-          <Portfolio />
-          {/* </section> */}{" "}
-        </LazyLoad>
-      </Suspense>
-      <Suspense fallback={"loading..."}>
-        <LazyLoad height={"100vh"} offset={-100}>
-          <section id="#contact">
-            <Contact />
-          </section>{" "}
-        </LazyLoad>
-      </Suspense>
+    <div className="app-shell">
+      <Navbar />
+      <main>
+        <Hero />
+        <About />
+        <Services />
+        <Experience />
+        <Portfolio />
+        <Research />
+        <Education />
+        <Contact />
+      </main>
+      <Footer />
     </div>
   );
 };
