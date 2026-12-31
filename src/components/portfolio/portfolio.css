@@ -50,26 +50,25 @@
   transition: transform 0.4s ease;
 }
 
+.project-image-wrap.is-contain {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+.project-image-wrap.is-contain img {
+  object-fit: contain;
+}
+
 .project-card:hover .project-image-wrap img {
-  transform: scale(1.04);
+  transform: scale(1.03);
 }
 
 .graphic-sdn {
   background: radial-gradient(circle at 20% 20%, rgba(245, 158, 11, 0.22), transparent 55%),
     radial-gradient(circle at 80% 70%, rgba(56, 189, 248, 0.16), transparent 55%),
     linear-gradient(135deg, #141418 0%, #202026 100%);
-}
-
-.graphic-rag {
-  background: radial-gradient(circle at 25% 80%, rgba(252, 211, 77, 0.18), transparent 55%),
-    radial-gradient(circle at 82% 22%, rgba(245, 158, 11, 0.2), transparent 55%),
-    linear-gradient(135deg, #141418 0%, #222228 100%);
-}
-
-.graphic-syncon {
-  background: radial-gradient(circle at 18% 22%, rgba(245, 158, 11, 0.18), transparent 55%),
-    radial-gradient(circle at 82% 78%, rgba(52, 211, 153, 0.14), transparent 55%),
-    linear-gradient(135deg, #141418 0%, #1f2024 100%);
 }
 
 .graphic-agent {

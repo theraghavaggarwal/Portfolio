@@ -193,7 +193,10 @@ export const PROJECTS = [
     category: "Full-Stack & Realtime",
     visibility: "private",
     date: "Dec 2026",
-    visual: "syncon",
+    visual: "image",
+    img: "/syncon-cover.jpg",
+    imgFit: "contain",
+    imgBg: "#0B0A0F",
     metric: "OAuth 2.0 PKCE · AES-256-GCM",
     bullets: [
       "Built a private 1:1 Spotify listening dashboard enabling couples and friends to link accounts, view live activity, and voluntarily sync playback.",
@@ -210,7 +213,10 @@ export const PROJECTS = [
     category: "Generative AI & NLP",
     visibility: "public",
     date: "Dec 2026",
-    visual: "rag",
+    visual: "image",
+    img: "/maria-cover.png",
+    imgFit: "contain",
+    imgBg: "#F9FAFB",
     metric: "11 retrieval approaches · 20 domains",
     bullets: [
       "Benchmarked 11 retrieval strategies across 20 domains, combining lexical methods (TF-IDF, BM25) with fine-tuned BERT dense embeddings.",

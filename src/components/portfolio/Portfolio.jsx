@@ -34,88 +34,6 @@ const SdnGraphic = () => (
   </div>
 );
 
-const RagGraphic = () => (
-  <div className="project-graphic graphic-rag" aria-hidden="true">
-    <svg viewBox="0 0 480 270" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="26" y="68" width="102" height="44" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(252,211,77,0.34)" />
-      <text x="46" y="95" fill="#fafaf9" fontSize="12" fontWeight="600" fontFamily="ui-monospace, monospace">
-        TF-IDF
-      </text>
-      <rect x="26" y="126" width="102" height="44" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(251,146,60,0.42)" />
-      <text x="56" y="153" fill="#fafaf9" fontSize="12" fontWeight="600" fontFamily="ui-monospace, monospace">
-        BM25
-      </text>
-      <rect x="26" y="184" width="102" height="44" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(56,189,248,0.4)" />
-      <text x="42" y="211" fill="#fafaf9" fontSize="11.5" fontWeight="600" fontFamily="ui-monospace, monospace">
-        Embeddings
-      </text>
-
-      <path d="M128 90 L190 148 M128 148 L190 148 M128 206 L190 148" stroke="rgba(252,211,77,0.48)" strokeWidth="2" />
-
-      <rect x="190" y="108" width="108" height="80" rx="14" fill="rgba(245,158,11,0.18)" stroke="#f59e0b" strokeWidth="1.5" />
-      <text x="218" y="143" fill="#fcd34d" fontSize="12" fontWeight="700" fontFamily="ui-monospace, monospace">
-        RRF +
-      </text>
-      <text x="205" y="163" fill="#fafaf9" fontSize="11.5" fontWeight="600" fontFamily="system-ui, sans-serif">
-        Cross-Encoder
-      </text>
-
-      <path d="M298 148 L350 148" stroke="#fcd34d" strokeWidth="2.5" strokeLinecap="round" />
-
-      <rect x="350" y="108" width="104" height="80" rx="14" fill="rgba(251,146,60,0.16)" stroke="#fb923c" strokeWidth="1.5" />
-      <text x="374" y="143" fill="#fde68a" fontSize="12" fontWeight="700" fontFamily="ui-monospace, monospace">
-        Ollama
-      </text>
-      <text x="369" y="163" fill="#c9c6bf" fontSize="11" fontWeight="500" fontFamily="system-ui, sans-serif">
-        CRAG Eval
-      </text>
-
-      <rect x="26" y="22" width="194" height="28" rx="14" fill="rgba(14,14,17,0.78)" stroke="rgba(252,211,77,0.3)" />
-      <text x="41" y="40" fill="#fcd34d" fontSize="10.5" fontWeight="600" fontFamily="ui-monospace, monospace">
-        11 Retrievers · 20 Domains
-      </text>
-    </svg>
-  </div>
-);
-
-const SynconGraphic = () => (
-  <div className="project-graphic graphic-syncon" aria-hidden="true">
-    <svg viewBox="0 0 480 270" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="24" y="22" width="176" height="28" rx="14" fill="rgba(14,14,17,0.8)" stroke="rgba(252,211,77,0.32)" />
-      <text x="38" y="40" fill="#fcd34d" fontSize="10.5" fontWeight="600" fontFamily="ui-monospace, monospace">
-        OAuth PKCE · AES-256
-      </text>
-
-      <rect x="40" y="92" width="150" height="106" rx="16" fill="rgba(255,255,255,0.05)" stroke="rgba(252,211,77,0.34)" strokeWidth="1.5" />
-      <circle cx="80" cy="136" r="20" fill="rgba(245,158,11,0.2)" stroke="#f59e0b" strokeWidth="1.5" />
-      <path d="M74 128 L90 136 L74 144 Z" fill="#fcd34d" />
-      <rect x="112" y="124" width="60" height="8" rx="4" fill="rgba(255,255,255,0.25)" />
-      <rect x="112" y="140" width="42" height="6" rx="3" fill="rgba(201,198,191,0.3)" />
-      <rect x="58" y="172" width="114" height="6" rx="3" fill="rgba(255,255,255,0.1)" />
-      <rect x="58" y="172" width="68" height="6" rx="3" fill="#f59e0b" />
-
-      <rect x="290" y="92" width="150" height="106" rx="16" fill="rgba(255,255,255,0.05)" stroke="rgba(52,211,153,0.34)" strokeWidth="1.5" />
-      <circle cx="330" cy="136" r="20" fill="rgba(52,211,153,0.18)" stroke="#34d399" strokeWidth="1.5" />
-      <path d="M324 128 L340 136 L324 144 Z" fill="#6ee7b7" />
-      <rect x="362" y="124" width="60" height="8" rx="4" fill="rgba(255,255,255,0.25)" />
-      <rect x="362" y="140" width="42" height="6" rx="3" fill="rgba(201,198,191,0.3)" />
-      <rect x="308" y="172" width="114" height="6" rx="3" fill="rgba(255,255,255,0.1)" />
-      <rect x="308" y="172" width="68" height="6" rx="3" fill="#34d399" />
-
-      <path d="M196 145 C220 120, 260 170, 284 145" stroke="#fcd34d" strokeWidth="2.5" strokeLinecap="round" strokeDasharray="4 4" />
-      <circle cx="240" cy="145" r="14" fill="rgba(245,158,11,0.22)" stroke="#f59e0b" strokeWidth="1.5" />
-      <text x="226" y="149" fill="#fde68a" fontSize="9.5" fontWeight="700" fontFamily="ui-monospace, monospace">
-        SYNC
-      </text>
-
-      <rect x="150" y="220" width="180" height="28" rx="10" fill="rgba(20,20,24,0.82)" stroke="rgba(52,211,153,0.4)" />
-      <text x="167" y="238" fill="#a7f3d0" fontSize="10.5" fontWeight="600" fontFamily="ui-monospace, monospace">
-        Supabase Realtime · 1:1
-      </text>
-    </svg>
-  </div>
-);
-
 const AgentGraphic = () => (
   <div className="project-graphic graphic-agent" aria-hidden="true">
     <svg viewBox="0 0 480 270" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -172,11 +90,13 @@ const AgentGraphic = () => (
 
 const ProjectVisual = ({ project }) => {
   if (project.visual === "sdn") return <SdnGraphic />;
-  if (project.visual === "rag") return <RagGraphic />;
-  if (project.visual === "syncon") return <SynconGraphic />;
   if (project.visual === "agent") return <AgentGraphic />;
+  const isContain = project.imgFit === "contain";
   return (
-    <div className="project-image-wrap">
+    <div
+      className={`project-image-wrap ${isContain ? "is-contain" : ""}`}
+      style={project.imgBg ? { background: project.imgBg } : undefined}
+    >
       <img src={project.img} alt={project.title} loading="lazy" />
     </div>
   );
