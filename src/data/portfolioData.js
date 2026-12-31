@@ -201,7 +201,7 @@ export const PROJECTS = [
       "Powered by Supabase PostgreSQL, Auth, and Realtime with atomic partnership RPCs, HTTP 429 exponential backoff, and Vitest unit tests.",
     ],
     tags: ["Next.js", "TypeScript", "Supabase", "Spotify API", "Tailwind CSS", "Vitest"],
-    demoUrl: "https://syncon-lyra.vercel.app",
+    demoUrl: "https://synconlyra.vercel.app",
     demoLabel: "Live Demo",
   },
   {
